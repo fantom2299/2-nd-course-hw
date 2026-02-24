@@ -81,10 +81,6 @@ body {
     left: 172px;
 }
 
-
-
-
-
 /* big-star--mob {
     
 } */
@@ -163,12 +159,10 @@ body {
     display: none;
 }
 
-.about-games {
+.center {
     background: #202027;
-    padding: 0 79px 0 0;
     padding-left: calc(50% - 600px);
-    /* margin: 0 auto;
-    max-width: 1440px; */
+    padding-right: calc(50% - 600px);
 }
 
 .about-games--header {
@@ -309,8 +303,7 @@ body {
     height: 584px;
     position: relative;
     left: 862px;
-   
-    top: -4964px;
+    bottom: 4840px;
     z-index: 0;
 }
 
@@ -338,7 +331,7 @@ body {
 .mini-games {
     margin-top: 96px;
     background: #202027;
-    /* height: 3310px; */
+    height: 2910px;
 }
 
 .mini-games--title {
@@ -936,7 +929,6 @@ body {
 
 @media (max-width: 1440px) {
     .testing-img,
-    
     .big-star-2-1 {
         display: none;
     }
